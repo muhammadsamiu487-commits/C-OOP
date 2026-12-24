@@ -1,0 +1,2 @@
+LastScore=0
+HighestScore=0
